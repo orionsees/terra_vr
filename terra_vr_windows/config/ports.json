@@ -1,0 +1,5 @@
+{
+    "left_arm_port": "COM19",
+    "right_arm_port": "COM20",
+    "tcp_host": "0.0.0.0"
+}

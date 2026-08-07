@@ -1,0 +1,23 @@
+# terra_vr_windows — pip dependencies
+#
+# IMPORTANT: pybullet is NOT in this file on purpose. There is no pip wheel for
+# pybullet on Python 3.12 / Windows, and building from source needs the MSVC C++
+# Build Tools. Install the prebuilt conda-forge binary instead:
+#
+#     conda install -c conda-forge pybullet -y
+#
+# Then:  pip install -r requirements.txt
+#
+# See README.md "Step 1 - Install" for the full walkthrough.
+
+pyserial>=3.5
+numpy>=2.0
+scipy>=1.11
+matplotlib>=3.8
+hand-tracking-sdk==1.1.0
+
+# Only needed to CALIBRATE the arms (provides the `lerobot-calibrate` and
+# `lerobot-find-port` commands). The teleoperation pipeline itself never
+# imports lerobot. Skip it if config/left_arm.json + right_arm.json are
+# already correct for YOUR arms.
+lerobot>=0.6.1
