@@ -1,4 +1,4 @@
-# terra_vr_linux - VR Teleoperation for Dual SO-101 Arms (Linux)
+# VR Teleoperation for Dual SO-101 Arms (Linux)
 
 Control two SO-101 robotic arms with your hands using a Meta Quest headset.
 Runs on Ubuntu 22.04. The scripts talk to each other over a lightweight local
