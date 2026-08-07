@@ -455,6 +455,7 @@ Run these from `src` while Step 2 is running.
 
 Something not working, or want to suggest an improvement? Get in touch:
 
-**\<Your Name>** - \<your.email@example.com>
+**\<Sarthak Jain>** - \<sarthak.jain@e-yantra.org>
+**\<Sahil Shinde>** - \<sahil.shinde@e-yantra.org>
 
 You can also open an issue on the GitHub repo.
