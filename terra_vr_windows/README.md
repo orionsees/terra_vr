@@ -349,6 +349,9 @@ run the plain `python ik_control.py` for both arms.
 Press **Ctrl+C** in the second terminal first, then **Ctrl+C** in the Step 2
 terminal.
 
+You can also stop teleoperation from inside the headset - tap the **menu button**
+that appears on your left hand.
+
 > If you close the Step 2 terminal first, the arm connections can be left
 > running and will block the USB ports next time. To clear them, run this in
 > PowerShell:
