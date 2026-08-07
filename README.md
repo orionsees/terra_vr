@@ -4,6 +4,11 @@ Control two SO-101 robotic arms with your hands using a Meta Quest headset.
 Runs on Ubuntu 22.04. The scripts talk to each other over a lightweight local
 TCP bus (`bus.py`), so the whole pipeline is plain Python processes.
 
+> **Which code is this?** The folder is called `terra_vr/` on *every* branch -
+> the branch decides what's inside it. This README says **(Linux)** in its
+> title, so you're on `main` and looking at the Linux code. Confirm any time
+> with `git branch --show-current`.
+
 ```
 Your hands -> Quest headset -> Wi-Fi -> Ubuntu PC -> USB -> two SO-101 arms
 ```
@@ -43,12 +48,14 @@ slack.
 
 ```bash
 git clone https://github.com/orionsees/terra_vr.git
-cd terra_vr/terra_vr_linux/src
+cd terra_vr/terra_vr/src
 ```
 
 > **Stay on the `main` branch.** That's what a fresh clone gives you, and it's
-> the branch with the Linux scripts. `windows_version` is a different layout
-> entirely. Check with `git branch --show-current` - it should print `main`.
+> the branch with the Linux scripts. `windows_version` has a `terra_vr/` folder
+> too - same name, but it holds the Windows code, so none of the commands below
+> will work there. Check with `git branch --show-current` - it should print
+> `main`.
 
 > **Stay in the `src` folder.** Every command below runs from here. If you run
 > them from anywhere else you'll get `ModuleNotFoundError: No module named 'bus'`.
@@ -312,7 +319,7 @@ Open a **second terminal**:
 
 ```bash
 conda activate lerobot
-cd <where-you-cloned-it>/terra_vr/terra_vr_linux/src
+cd <where-you-cloned-it>/terra_vr/terra_vr/src
 python3 ik_control.py --calibrate
 ```
 
