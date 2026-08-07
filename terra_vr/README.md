@@ -1,7 +1,12 @@
-# terra_vr_windows - VR Teleoperation for Dual SO-101 Arms
+# VR Teleoperation for Dual SO-101 Arms (Windows)
 
 Control two SO-101 robotic arms with your hands using a Meta Quest headset.
 Runs natively on Windows - no ROS2, no Linux, no WSL.
+
+> **Which code is this?** The folder is called `terra_vr/` on *every* branch -
+> the branch decides what's inside it. This README says **(Windows)** in its
+> title, so you're on `windows_version` and looking at the Windows code.
+> Confirm any time with `git branch --show-current`.
 
 ```
 Your hands -> Quest headset -> Wi-Fi -> Windows PC -> USB -> two SO-101 arms
@@ -44,16 +49,18 @@ slack.
 git clone https://github.com/orionsees/terra_vr.git
 cd terra_vr
 git checkout windows_version
-cd terra_vr_windows\src
+cd terra_vr\src
 ```
 
 > **Don't skip the `git checkout`.** A fresh clone puts you on the `main`
-> branch, which does not contain the `terra_vr_windows` folder at all - the
-> last `cd` will fail with "The system cannot find the path specified."
-> Switching to `windows_version` is what makes the folder appear.
+> branch, which has a `terra_vr\` folder too - but it holds the **Linux**
+> code. The `cd` will still succeed, and the scripts will then fail in
+> confusing ways. The folder name is identical on both branches; only the
+> branch differs.
 >
 > To confirm you're on the right branch, run `git branch --show-current`. It
-> should print `windows_version`.
+> should print `windows_version`. The README inside the folder always names
+> the platform in its title.
 
 > **Stay in the `src` folder.** Every command below runs from here. If you run
 > them from anywhere else you'll get `ModuleNotFoundError: No module named 'bus'`.
@@ -244,7 +251,7 @@ Open a **second terminal**:
 
 ```bat
 conda activate lerobot
-cd <where-you-cloned-it>\terra_vr\terra_vr_windows\src
+cd <where-you-cloned-it>\terra_vr\terra_vr\src
 python ik_control.py --calibrate
 ```
 

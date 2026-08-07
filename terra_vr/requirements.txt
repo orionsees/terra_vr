@@ -1,4 +1,4 @@
-# terra_vr_windows — pip dependencies
+# terra_vr (windows_version branch) — pip dependencies
 #
 # IMPORTANT: pybullet is NOT in this file on purpose. There is no pip wheel for
 # pybullet on Python 3.12 / Windows, and building from source needs the MSVC C++
